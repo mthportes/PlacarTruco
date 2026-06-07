@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.PlacarTruco" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.PlacarTruco" parent="Base.Theme.PlacarTruco" />
+</resources>

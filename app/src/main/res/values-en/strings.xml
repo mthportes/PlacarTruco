@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Truco Score</string>
+    <string name="home_subtitle">Track the game with ease</string>
+    <string name="start_game">Start game</string>
+    <string name="scoreboard_title">Scoreboard</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_label">Language</string>
+    <string name="language_pt">Português</string>
+    <string name="language_en">English</string>
+    <string name="score_target">/%1$d</string>
+    <string name="vs_label">VS</string>
+    <string name="wins_short">%1$d wins</string>
+    <string name="action_history_short">History</string>
+    <string name="action_reset_short">Reset</string>
+    <string name="action_names_short">Names</string>
+    <string name="default_player_1">Player 1</string>
+    <string name="default_player_2">Player 2</string>
+    <string name="player_1_label">Player 1</string>
+    <string name="player_2_label">Player 2</string>
+    <string name="match_history">Match history</string>
+    <string name="reset_history">Reset history</string>
+    <string name="set_names">Set names</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="reset_confirm_title">Reset everything?</string>
+    <string name="reset_confirm_message">This will clear scores, wins, and player names. This action cannot be undone.</string>
+    <string name="win_dialog_title">Round over</string>
+    <string name="win_dialog_message">%1$s won the round!</string>
+    <string name="history_reset_toast">Scores and history have been reset</string>
+    <string name="history_entry">%1$s: %2$d</string>
+    <string name="wins_label">wins</string>
+</resources>

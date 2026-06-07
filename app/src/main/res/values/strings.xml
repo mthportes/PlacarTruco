@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Placar Truco</string>
+    <string name="home_subtitle">Marque a partida com praticidade</string>
+    <string name="start_game">Iniciar partida</string>
+    <string name="scoreboard_title">Placar</string>
+    <string name="theme_label">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="language_label">Idioma</string>
+    <string name="language_pt">Português</string>
+    <string name="language_en">English</string>
+    <string name="score_target">/%1$d</string>
+    <string name="vs_label">VS</string>
+    <string name="wins_short">%1$d vitórias</string>
+    <string name="action_history_short">Histórico</string>
+    <string name="action_reset_short">Zerar</string>
+    <string name="action_names_short">Nomes</string>
+    <string name="default_player_1">Jogador 1</string>
+    <string name="default_player_2">Jogador 2</string>
+    <string name="player_1_label">Jogador 1</string>
+    <string name="player_2_label">Jogador 2</string>
+    <string name="match_history">Histórico de jogadas</string>
+    <string name="reset_history">Zerar histórico</string>
+    <string name="set_names">Informar nomes</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="back">Voltar</string>
+    <string name="reset_confirm_title">Zerar tudo?</string>
+    <string name="reset_confirm_message">Isso apagará pontuação, vitórias e nomes dos jogadores. Esta ação não pode ser desfeita.</string>
+    <string name="win_dialog_title">Partida encerrada</string>
+    <string name="win_dialog_message">%1$s venceu a partida!</string>
+    <string name="history_reset_toast">Histórico e pontuação reiniciados</string>
+    <string name="history_entry">%1$s: %2$d</string>
+    <string name="wins_label">vitórias</string>
+</resources>

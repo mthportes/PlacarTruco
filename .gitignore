@@ -1,0 +1,63 @@
+# ============================================================
+# Placar Truco — arquivos que NÃO devem ir para o repositório
+# ============================================================
+
+# --- Gradle ---
+.gradle/
+build/
+**/build/
+
+# --- Android Studio / IntelliJ ---
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/runConfigurations/
+
+# --- Configuração local (caminho do SDK — específico da máquina) ---
+local.properties
+
+# --- Ferramentas de editor / IA (locais) ---
+.cursor/
+.vscode/
+
+# --- Build nativo / NDK ---
+.externalNativeBuild/
+.cxx/
+
+# --- Saídas compiladas e pacotes ---
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# --- Kotlin ---
+.kotlin/
+
+# --- Capturas de tela do Android Studio ---
+captures/
+
+# --- Chaves de assinatura (NUNCA subir) ---
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# --- Logs e relatórios locais ---
+*.log
+*.hprof
+
+# --- Sistema operacional ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Variáveis de ambiente / segredos ---
+.env
+.env.*
+*.pem
